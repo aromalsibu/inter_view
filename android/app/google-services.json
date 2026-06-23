@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "916006220336",
+    "project_id": "flutterflight-c1906",
+    "storage_bucket": "flutterflight-c1906.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:916006220336:android:71d9f926a28e05ed3673f5",
+        "android_client_info": {
+          "package_name": "com.example.inter_view"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "916006220336-k3ui5bgk285qkk5vts12glkedvht6m9i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBnEd4nVGxMq7UnEBY-tCxNh_potFapPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "916006220336-k3ui5bgk285qkk5vts12glkedvht6m9i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
